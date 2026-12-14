@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ногтевая студия</title>
+<style>
+  body { background: #1e1e1e; color: white; font-family: Arial, sans-serif; text-align: center; }
+  h1 { color: #ff69b4; }
+  ul { list-style: none; padding: 0; }
+  li { font-size: 24px; margin: 10px; }
+  input, select, .btn { display: block; width: 260px; margin: 10px auto; padding: 12px; border: none; border-radius: 8px; box-sizing: border-box; font-size: 16px; }
+  .btn { background: #ff69b4; color: black; }
+  input[type="checkbox"] { display: inline; width: auto; }
+  .hero { width: 100%; max-width: 600px; border-radius: 12px; }
+h2 { color: #ff69b4; margin-top: 40px; }
+.masters { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.card { background: #2c2c2c; padding: 16px; width: 220px; border-radius: 12px; }
+a { color: #ff69b4; }
+</style>
+</head>
+<body>
+  <h1>Ногтевая студия «Розовый Лак»</h1>
+<img class="hero" src="nails.jpg" alt="Интерьер ногтевой студии">
+  <p>Маникюр с 10:00 до 21:00</p>
+  <p>Адрес: ул. Ленина, 5</p>
+  <ul>
+    <li>Классический маникюр: 1200 ₽</li>
+    <li>Покрытие гель-лаком: 900 ₽</li>
+    <li>Наращивание ногтей: 2500 ₽</li>
+  </ul>
+ <h2>Наши мастера</h2>
+<div class="masters">
+  <div class="card"><h3>Анна</h3><p>Маникюр и покрытие гель-лаком</p></div>
+  <div class="card"><h3>Мария</h3><p>Наращивание и дизайн ногтей</p></div>
+</div>
+<h2>Запись</h2>
+<form action="send.php" method="post">
+    <input type="text" name="name" placeholder="Ваше имя" required>
+    <input type="tel" name="phone" placeholder="Телефон" required>
+    <select name="service" required>
+      <option value="">Выберите услугу</option>
+      <option>Классический маникюр</option>
+      <option>Покрытие гель-лаком</option>
+      <option>Наращивание ногтей</option>
+    </select>
+    <input type="datetime-local" name="time" min="2026-12-14T10:00" max="2027-12-31T21:00" required>
+    <label><input type="checkbox" required> Согласен на обработку данных</label>
+    <button class="btn" type="submit">Записаться</button>
+  </form>
+  <h2>Контакты</h2>
+<p><a href="tel:+70000000000">+7 000 000-00-00</a></p>
+</body>
+</html>
